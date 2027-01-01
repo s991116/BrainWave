@@ -1,0 +1,48 @@
+import type { SpectrumCard } from "../../game/models/GameState";
+
+export const danishSpectrumCards: SpectrumCard[] = [
+  { id: "c01", sides: { A: { leftLabel: "Glemt klassiker", rightLabel: "Overhypet hit" }, B: { leftLabel: "Bedre kold", rightLabel: "Bedre varm" } } },
+  { id: "c02", sides: { A: { leftLabel: "Let at stave", rightLabel: "Svær at stave" }, B: { leftLabel: "Morgenmenneske", rightLabel: "Natteravn" } } },
+  { id: "c03", sides: { A: { leftLabel: "Billig fornøjelse", rightLabel: "Dyr fornøjelse" }, B: { leftLabel: "Stille hobby", rightLabel: "Larmende hobby" } } },
+  { id: "c04", sides: { A: { leftLabel: "Undervurderet by", rightLabel: "Overvurderet by" }, B: { leftLabel: "God til børn", rightLabel: "God til voksne" } } },
+  { id: "c05", sides: { A: { leftLabel: "Sund snack", rightLabel: "Usund snack" }, B: { leftLabel: "Bedst alene", rightLabel: "Bedst i flok" } } },
+  { id: "c06", sides: { A: { leftLabel: "Gammeldags", rightLabel: "Fremtidsagtig" }, B: { leftLabel: "Praktisk gave", rightLabel: "Fjollet gave" } } },
+  { id: "c07", sides: { A: { leftLabel: "Let job", rightLabel: "Hårdt job" }, B: { leftLabel: "Kedelig superkraft", rightLabel: "Fed superkraft" } } },
+  { id: "c08", sides: { A: { leftLabel: "Rart dyr", rightLabel: "Farligt dyr" }, B: { leftLabel: "Lille problem", rightLabel: "Kæmpe problem" } } },
+  { id: "c09", sides: { A: { leftLabel: "Dårlig film til fest", rightLabel: "God film til fest" }, B: { leftLabel: "Glemmes hurtigt", rightLabel: "Huskes længe" } } },
+  { id: "c10", sides: { A: { leftLabel: "Lavstatus", rightLabel: "Højstatus" }, B: { leftLabel: "Hemmelig talent", rightLabel: "Åbenlys talent" } } },
+  { id: "c11", sides: { A: { leftLabel: "Kort rejse", rightLabel: "Lang rejse" }, B: { leftLabel: "Tryg ferie", rightLabel: "Vild ferie" } } },
+  { id: "c12", sides: { A: { leftLabel: "Dårligt råd", rightLabel: "Godt råd" }, B: { leftLabel: "Overrated undskyldning", rightLabel: "Ærlig undskyldning" } } },
+  { id: "c13", sides: { A: { leftLabel: "Blød lyd", rightLabel: "Skarp lyd" }, B: { leftLabel: "Roligt sted", rightLabel: "Kaotisk sted" } } },
+  { id: "c14", sides: { A: { leftLabel: "Let at finde", rightLabel: "Svær at finde" }, B: { leftLabel: "Unødvendig opfindelse", rightLabel: "Uundværlig opfindelse" } } },
+  { id: "c15", sides: { A: { leftLabel: "Barnlig glæde", rightLabel: "Voksen glæde" }, B: { leftLabel: "Dårlig vane", rightLabel: "God vane" } } },
+  { id: "c16", sides: { A: { leftLabel: "Kold person", rightLabel: "Varm person" }, B: { leftLabel: "Til at stole på", rightLabel: "Svær at gennemskue" } } },
+  { id: "c17", sides: { A: { leftLabel: "Svag kaffe", rightLabel: "Stærk kaffe" }, B: { leftLabel: "Morgenmad", rightLabel: "Natsnack" } } },
+  { id: "c18", sides: { A: { leftLabel: "Hurtigt glemt sang", rightLabel: "Ørehænger" }, B: { leftLabel: "Til at synge med på", rightLabel: "Til at sidde stille til" } } },
+  { id: "c19", sides: { A: { leftLabel: "Rodet rum", rightLabel: "Pænt rum" }, B: { leftLabel: "Hyggeligt rod", rightLabel: "Stressende rod" } } },
+  { id: "c20", sides: { A: { leftLabel: "Let samtaleemne", rightLabel: "Akavet samtaleemne" }, B: { leftLabel: "God smalltalk", rightLabel: "Dyb samtale" } } },
+  { id: "c21", sides: { A: { leftLabel: "Billig date", rightLabel: "Dyr date" }, B: { leftLabel: "Sikker date", rightLabel: "Vovet date" } } },
+  { id: "c22", sides: { A: { leftLabel: "Dårligt vejr til tur", rightLabel: "Godt vejr til tur" }, B: { leftLabel: "Indendørsdag", rightLabel: "Udendørsdag" } } },
+  { id: "c23", sides: { A: { leftLabel: "Ukendt opfinder", rightLabel: "Berømt opfinder" }, B: { leftLabel: "Ændrede lidt", rightLabel: "Ændrede alt" } } },
+  { id: "c24", sides: { A: { leftLabel: "Svag duft", rightLabel: "Stærk duft" }, B: { leftLabel: "God duft", rightLabel: "Dårlig duft" } } },
+  { id: "c25", sides: { A: { leftLabel: "Let at lære", rightLabel: "Svær at mestre" }, B: { leftLabel: "Soloaktivitet", rightLabel: "Holdaktivitet" } } },
+  { id: "c26", sides: { A: { leftLabel: "Glemt skolefag", rightLabel: "Nyttigt skolefag" }, B: { leftLabel: "Terperi", rightLabel: "Nysgerrighed" } } },
+  { id: "c27", sides: { A: { leftLabel: "Lille sejr", rightLabel: "Stor sejr" }, B: { leftLabel: "Held", rightLabel: "Fortjent" } } },
+  { id: "c28", sides: { A: { leftLabel: "Kedelig farve", rightLabel: "Livlig farve" }, B: { leftLabel: "Diskret tøj", rightLabel: "Opsigtsvækkende tøj" } } },
+  { id: "c29", sides: { A: { leftLabel: "Dårlig undskyldning for at gå", rightLabel: "God undskyldning for at gå" }, B: { leftLabel: "Kommer for tidligt", rightLabel: "Kommer for sent" } } },
+  { id: "c30", sides: { A: { leftLabel: "Svag karakter", rightLabel: "Stærk karakter" }, B: { leftLabel: "Skurk man forstår", rightLabel: "Skurk man hader" } } },
+  { id: "c31", sides: { A: { leftLabel: "Hurtig ret", rightLabel: "Langsom ret" }, B: { leftLabel: "Hverdagsmad", rightLabel: "Festmad" } } },
+  { id: "c32", sides: { A: { leftLabel: "Glemt app", rightLabel: "Uundværlig app" }, B: { leftLabel: "Tidsrøver", rightLabel: "Tidsbesparer" } } },
+  { id: "c33", sides: { A: { leftLabel: "Lav risiko", rightLabel: "Høj risiko" }, B: { leftLabel: "Fortryder man", rightLabel: "Fortæller man om" } } },
+  { id: "c34", sides: { A: { leftLabel: "Stille instrument", rightLabel: "Larmende instrument" }, B: { leftLabel: "Let at begynde på", rightLabel: "Kræver års øvelse" } } },
+  { id: "c35", sides: { A: { leftLabel: "Dårligt kælenavn", rightLabel: "Godt kælenavn" }, B: { leftLabel: "Barnligt navn", rightLabel: "Voksent navn" } } },
+  { id: "c36", sides: { A: { leftLabel: "Kort bog", rightLabel: "Lang bog" }, B: { leftLabel: "Let læsning", rightLabel: "Tung læsning" } } },
+  { id: "c37", sides: { A: { leftLabel: "Svag undskyldning", rightLabel: "Stærk undskyldning" }, B: { leftLabel: "Ærlig fejl", rightLabel: "Dårlig dækhistorie" } } },
+  { id: "c38", sides: { A: { leftLabel: "Ukendt land", rightLabel: "Velkendt land" }, B: { leftLabel: "Billigt rejsemål", rightLabel: "Dyrt rejsemål" } } },
+  { id: "c39", sides: { A: { leftLabel: "Rolig sport", rightLabel: "Intens sport" }, B: { leftLabel: "Tilskuersport", rightLabel: "Deltagersport" } } },
+  { id: "c40", sides: { A: { leftLabel: "Glemt trend", rightLabel: "Kommende trend" }, B: { leftLabel: "Kortvarig dille", rightLabel: "Blivende vane" } } },
+];
+
+export function getSpectrumCard(id: string): SpectrumCard | undefined {
+  return danishSpectrumCards.find((card) => card.id === id);
+}

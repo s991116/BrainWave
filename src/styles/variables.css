@@ -1,0 +1,28 @@
+:root {
+  --bg: #111827;
+  --bg-elevated: #1f2937;
+  --bg-soft: #0f172a;
+  --text: #f8fafc;
+  --muted: #cbd5e1;
+  --line: #334155;
+  --accent: #5eead4;
+  --accent-strong: #2dd4bf;
+  --danger: #fb7185;
+  --band-2: #fbbf24;
+  --band-3: #fb7185;
+  --band-4: #38bdf8;
+  --spectrum-border: 2px;
+  --spectrum-frame: #93c5fd;
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+  --radius: clamp(14px, 4vw, 20px);
+  --tap: clamp(44px, 5.6vh, 48px);
+  --space: clamp(10px, 2.4vw, 16px);
+  --panel-pad: clamp(12px, 3.4vw, 18px);
+  --title-size: clamp(1.28rem, 4.8vw, 1.65rem);
+  --body-size: clamp(0.92rem, 3.5vw, 1rem);
+  --spectrum-height: clamp(64px, 16vw, 84px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}

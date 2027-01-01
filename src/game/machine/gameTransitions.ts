@@ -1,0 +1,15 @@
+export const meaningfulEvents = [
+  "CONFIRM_SETUP",
+  "CONFIRM_HANDOVER",
+  "SELECT_CARD_SIDE",
+  "CONFIRM_CLUE",
+  "UPDATE_TEAM_GUESS",
+  "CONFIRM_TEAM_GUESS",
+  "SELECT_DIRECTION",
+  "CONFIRM_DIRECTION",
+  "REVEAL_TARGET",
+  "NEXT_ROUND",
+  "PAUSE",
+  "RESUME",
+  "NEW_GAME",
+] as const;
