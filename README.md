@@ -16,3 +16,9 @@ Mobile-first, offline-capable pass-and-play spectrum guessing game.
 3. First team to reach 10 with the higher score wins. A tie goes to sudden death.
 
 The UI is Danish. English strings are present for later translation.
+
+## GitHub Pages
+
+The production build uses relative asset paths, so it can be hosted at
+`https://s991116.github.io/` or `https://s991116.github.io/BrainWave/`.
+Pushing to `main` deploys the app through GitHub Actions.
